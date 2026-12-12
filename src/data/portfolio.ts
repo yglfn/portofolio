@@ -30,6 +30,16 @@ export interface ProjectItem {
   liveUrl: string | null
 }
 
+export interface ShowcaseCardItem {
+  id: string
+  index: string
+  title: string
+  subtitle: string
+  filterTag: string
+  projectId: string
+  imageSrc: string
+}
+
 export interface TechCategory {
   id: string
   index: string
@@ -128,6 +138,90 @@ export const SOCIAL_LINKS: SocialLink[] = [
   { id: 'github', label: 'GitHub', handle: null, url: null },
   { id: 'linkedin', label: 'LinkedIn', handle: null, url: null },
   { id: 'instagram', label: 'Instagram', handle: null, url: null },
+]
+
+export const WORK_FILTERS = [
+  'ALL',
+  'WEB SYSTEMS',
+  'COMPUTER VISION',
+  'IOT & ROBOTICS',
+  'UI/UX',
+  'RESEARCH',
+] as const
+
+export const WORK_SHOWCASE_CARDS: ShowcaseCardItem[] = [
+  {
+    id: 'card-aedo-main',
+    index: '01',
+    title: 'AEDO HOTEL SYARIAH',
+    subtitle: 'Full-Stack Reservation & Operations',
+    filterTag: 'WEB SYSTEMS',
+    projectId: 'aedo-hotel-syariah',
+    imageSrc: '/images/projects/project-01.svg',
+  },
+  {
+    id: 'card-road-vision',
+    index: '02',
+    title: 'ROAD DAMAGE DETECTION',
+    subtitle: 'YOLO Computer Vision Research',
+    filterTag: 'COMPUTER VISION',
+    projectId: 'road-damage-detection',
+    imageSrc: '/images/projects/project-02.svg',
+  },
+  {
+    id: 'card-iot-mcu',
+    index: '03',
+    title: 'IOT & ROBOTICS CORE',
+    subtitle: 'Arduino & Sensor Control Loop',
+    filterTag: 'IOT & ROBOTICS',
+    projectId: 'iot-robotics-projects',
+    imageSrc: '/images/projects/project-03.svg',
+  },
+  {
+    id: 'card-aedo-ops',
+    index: '04',
+    title: 'HOSPITALITY OPS UI',
+    subtitle: 'Check-In, Payments & Housekeeping',
+    filterTag: 'UI/UX',
+    projectId: 'aedo-hotel-syariah',
+    imageSrc: '/images/projects/project-04.svg',
+  },
+  {
+    id: 'card-vision-dataset',
+    index: '05',
+    title: 'SURFACE DATASET PIPELINE',
+    subtitle: 'Cross-Condition Generalization',
+    filterTag: 'RESEARCH',
+    projectId: 'road-damage-detection',
+    imageSrc: '/images/projects/project-05.svg',
+  },
+  {
+    id: 'card-oase-mech',
+    index: '06',
+    title: 'OASE 3 MECHANISM',
+    subtitle: 'Precision Linkage & Actuation',
+    filterTag: 'IOT & ROBOTICS',
+    projectId: 'iot-robotics-projects',
+    imageSrc: '/images/projects/project-06.svg',
+  },
+  {
+    id: 'card-sensor-stream',
+    index: '07',
+    title: 'EMBEDDED TELEMETRY',
+    subtitle: 'Closed-Loop Sensor Automation',
+    filterTag: 'IOT & ROBOTICS',
+    projectId: 'iot-robotics-projects',
+    imageSrc: '/images/projects/project-07.svg',
+  },
+  {
+    id: 'card-architecture',
+    index: '08',
+    title: 'SYSTEM ARCHITECTURE',
+    subtitle: 'Software, Data & Intelligent Hardware',
+    filterTag: 'WEB SYSTEMS',
+    projectId: 'aedo-hotel-syariah',
+    imageSrc: '/images/projects/project-08.svg',
+  },
 ]
 
 export const PROJECTS: ProjectItem[] = [

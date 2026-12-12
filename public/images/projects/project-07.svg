@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <rect width="800" height="540" fill="#101010"/>
+  <text x="64" y="94" fill="#8E8E8E" font-family="monospace" font-size="13" letter-spacing="2">AUTOMATION // EMBEDDED TELEMETRY</text>
+  <path d="M64 360 Q180 200 300 300 T540 210 T736 160" fill="none" stroke="#EDEDED" stroke-width="3"/>
+  <path d="M64 390 Q200 310 340 340 T600 260 T736 240" fill="none" stroke="#636363" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="300" cy="300" r="7" fill="#FFFFFF"/>
+  <circle cx="540" cy="210" r="7" fill="#FFFFFF"/>
+  <line x1="64" y1="420" x2="736" y2="420" stroke="#2D2D2D" stroke-width="1.5"/>
+  <text x="64" y="472" fill="#D4D4D4" font-family="Georgia, serif" font-size="32" font-style="italic">Closed-Loop Sensor Signal Stream</text>
+</svg>

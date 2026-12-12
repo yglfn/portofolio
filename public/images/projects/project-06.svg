@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <rect width="800" height="540" fill="#D9D9D9"/>
+  <rect x="52" y="52" width="696" height="436" rx="16" fill="#0B0B0B"/>
+  <circle cx="290" cy="270" r="95" fill="none" stroke="#EDEDED" stroke-width="3"/>
+  <circle cx="290" cy="270" r="34" fill="#EDEDED"/>
+  <circle cx="485" cy="270" r="68" fill="none" stroke="#8E8E8E" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="485" cy="270" r="22" fill="#8E8E8E"/>
+  <line x1="290" y1="270" x2="485" y2="270" stroke="#FFFFFF" stroke-width="4"/>
+  <text x="90" y="108" fill="#8E8E8E" font-family="monospace" font-size="13" letter-spacing="2">OASE 3 // ROBOT MECHANISM PROTOTYPE</text>
+  <text x="90" y="446" fill="#EDEDED" font-family="Georgia, serif" font-size="36" font-style="italic">Precision Linkage &amp; Actuation</text>
+</svg>

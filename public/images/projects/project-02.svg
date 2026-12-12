@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <rect width="800" height="540" fill="#121212"/>
+  <path d="M120 540 L290 60 M680 540 L510 60" stroke="#303030" stroke-width="2"/>
+  <path d="M400 540 L400 60" stroke="#454545" stroke-width="3" stroke-dasharray="20 18"/>
+  <path d="M235 370 L268 338 L302 350 L330 315 L360 326" stroke="#D4D4D4" stroke-width="3" fill="none"/>
+  <path d="M475 236 L510 214 L545 232 L578 198" stroke="#A3A3A3" stroke-width="2.5" fill="none"/>
+  <rect x="215" y="296" width="165" height="96" fill="rgba(255,255,255,0.06)" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="215" y="268" width="165" height="28" fill="#FFFFFF"/>
+  <text x="226" y="287" fill="#050505" font-family="monospace" font-size="13" font-weight="bold">DEFECT_01 · CRACK</text>
+  <rect x="458" y="182" width="140" height="72" fill="rgba(255,255,255,0.04)" stroke="#A3A3A3" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <rect x="458" y="158" width="140" height="24" fill="#2A2A2A"/>
+  <text x="468" y="174" fill="#EDEDED" font-family="monospace" font-size="12">ROI_SURFACE</text>
+  <text x="48" y="64" fill="#8E8E8E" font-family="monospace" font-size="13" letter-spacing="2">CV RESEARCH // ROAD DAMAGE DETECTION</text>
+  <text x="48" y="488" fill="#EDEDED" font-family="Georgia, serif" font-size="34" font-style="italic">YOLO Surface Inference</text>
+</svg>
